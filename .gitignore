@@ -1,0 +1,13 @@
+# Node.js
+node_modules/
+
+# Builds
+dist/
+*.log
+pnpm-lock.yaml
+yarn.lock
+
+# Editor
+.DS_Store
+.vscode/
+.idea/
